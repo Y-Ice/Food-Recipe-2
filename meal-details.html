@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Details</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Navbar Section -->
+
+        <nav class="navbar">
+            <p class="logo"><span>🍴 Ephraim's</span> Receipe</p>
+            <div class="right">
+                <div class="search">
+                    <input type="text" placeholder="Search your Dish...">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+
+                <div class="dark theme-switch">
+                    <i class="fa-solid fa-circle-half-stroke"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Meal Details Section -->
+        <div class="meal-details">
+
+            <a href="index.html#menu" class="back-link"><i class="fa-solid fa-arrow-left"></i>Back to Menu</a>
+
+            <div class="meal-part">
+
+                <div class="left"><img id="meal-image" alt="Meal Image"></div>
+
+                <div class="right">
+                    <h2 id="meal-title"></h2>
+                    <h3><i class="fa-brands fa-dashcube"></i>Ingredients:</h3>
+                    <ul id="ingredients"></ul>
+                </div>
+
+            </div>
+
+            <h3><i class="fa-brands fa-dashcube"></i>Instructions:</h3>
+            <div id="meal-instructions"></div>
+
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer">
+            <p>&copy; 2026 Ephraim's Recipe. All rights reserved.</p>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+
+</body>
+
+</html>
